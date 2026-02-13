@@ -33,7 +33,7 @@ export default function Navbar() {
             <div className="flex h-8 w-8 items-center justify-center rounded-lg" style={{ backgroundColor: "#3b82f6" }}>
               <HeartPulse size={20} style={{ color: "#ffffff" }} />
             </div>
-            <span className="text-base font-semibold text-foreground">MediConnect</span>
+            <span className="text-base font-semibold text-foreground">Vaidya</span>
           </Link>
           <nav className="hidden items-center gap-1 md:flex">
             {navItems.map((item) => {
